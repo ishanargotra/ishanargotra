@@ -45,7 +45,6 @@ Let's turn it into something people love to use.
 
 - 💼 [Upwork Profile](https://www.upwork.com/freelancers/~012e07a5a77d20be7a)
 - 🏢 [Aviox Technologies](https://www.avioxtechnologies.com)
-- 💻 [Explore My Work](https://github.com/)
 
 ---
 
